@@ -1,0 +1,16 @@
+{
+  "item.project3.fluorite": "Fluorite",
+  "item.project3.raw_fluorite": "Raw Fluorite",
+  "item.project3.chisel": "Chisel ",
+
+  "block.project3.fluorite_block": "Block Of Fluorite",
+  "block.project3.raw_fluorite_block": "Block Of Raw Fluorite",
+  "block.project3.fluorite_ore": "Fluorite Ore",
+  "block.project3.end_fluorite_ore": "End Fluorite Ore",
+  "block.project3.nether_fluorite_ore": "Nether Fluorite Ore",
+  "block.project3.deepslate_fluorite_ore": "Deepslate Fluorite Ore",
+
+
+
+  "creativemodetab.project3.fluorite_items": "Fluorite Items"
+}
